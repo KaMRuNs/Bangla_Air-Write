@@ -1,0 +1,11 @@
+{
+  "model": "A",
+  "seed": 1,
+  "description": "Pen handwriting, with stroke-width normalization",
+  "params": 120692,
+  "epochs_run": 47,
+  "best_epoch": 47,
+  "best_val_accuracy": 0.7961468696594238,
+  "final_train_accuracy": 0.756539523601532,
+  "minutes": 39.8
+}

@@ -1,0 +1,11 @@
+{
+  "model": "T",
+  "seed": 42,
+  "description": "Transfer learning: MobileNetV3-Small pretrained on ImageNet",
+  "params": 1023812,
+  "epochs_run": 36,
+  "best_epoch": 35,
+  "best_val_accuracy": 0.9016255140304565,
+  "final_train_accuracy": 0.9357258677482605,
+  "minutes": 93.4
+}

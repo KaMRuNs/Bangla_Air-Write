@@ -1,0 +1,11 @@
+{
+  "model": "R",
+  "seed": 42,
+  "description": "Pen handwriting, with stroke-width normalization, ResNet-SE architecture",
+  "params": 341364,
+  "epochs_run": 38,
+  "best_epoch": 38,
+  "best_val_accuracy": 0.9069837331771851,
+  "final_train_accuracy": 0.9345669746398926,
+  "minutes": 97.0
+}
